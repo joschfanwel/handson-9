@@ -1,4 +1,4 @@
 package latihan1;
 
-public class Burung {
+public class burung {
 }
